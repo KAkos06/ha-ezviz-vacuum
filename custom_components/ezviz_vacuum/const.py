@@ -7,6 +7,7 @@ PLATFORMS = [
     "vacuum",
     "sensor",
     "binary_sensor",
+    "event",
     "select",
     "switch",
     "number",

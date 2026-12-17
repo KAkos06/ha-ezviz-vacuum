@@ -97,6 +97,10 @@ Additional sensors expose:
 
 Task duration can restart when the robot enters another phase, such as relocation.
 
+Event entities record observed cleaning transitions and new robot-reported error
+codes on the device page. Since the integration polls EZVIZ, very brief changes
+that happen between polls may not appear in the event history.
+
 Binary sensors show:
 
 - Online and charging status.

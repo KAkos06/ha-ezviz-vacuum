@@ -144,6 +144,10 @@
       "rest_mode_enabled": {"name": "Rest period enabled"},
       "rest_mode_active": {"name": "Rest period active"}
     },
+    "event": {
+      "activity": {"name": "Cleaning activity"},
+      "error": {"name": "Error"}
+    },
     "select": {
       "area_unit": {"name": "Area display unit", "state": {"m2": "m²", "sq_ft": "ft²", "ping": "Ping"}},
       "clean_mode": {"name": "Cleaning mode", "state": {"sweep": "Vacuum only", "mop": "Mop only", "sweep_and_mop": "Vacuum and mop", "sweep_then_mop": "Vacuum then mop"}},

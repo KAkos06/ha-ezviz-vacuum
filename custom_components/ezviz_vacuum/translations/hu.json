@@ -140,6 +140,10 @@
       "rest_mode_enabled": {"name": "Pihenőidő engedélyezve"},
       "rest_mode_active": {"name": "Pihenőidő aktív"}
     },
+    "event": {
+      "activity": {"name": "Takarítási esemény"},
+      "error": {"name": "Hiba"}
+    },
     "select": {
       "area_unit": {"name": "Terület mértékegysége", "state": {"m2": "m²", "sq_ft": "ft²", "ping": "Ping"}},
       "clean_mode": {"name": "Takarítási mód", "state": {"sweep": "Csak porszívózás", "mop": "Csak felmosás", "sweep_and_mop": "Porszívózás és felmosás", "sweep_then_mop": "Előbb porszívózás, majd felmosás"}},
